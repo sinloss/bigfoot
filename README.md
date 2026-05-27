@@ -16,7 +16,7 @@ bigfoot --refresh --force
 
 Please create a `.opts` file with all your options at your World of Warcraft\\`<_retail_ | _classic_ | _classic_era_ | _classic_titan_ >`\Interface\AddOns folder, for example:
 
-To exclude the **GDKP**, **Auctionator** and the **EasyFrames**, The file *C:\Program Files (x86)\World of Warcraft\_classic_titan_\Interface\AddOns\.opts*:
+To exclude the **GDKP**, **Auctionator** and the **EasyFrames**, The file *C:\Program Files (x86)\World of Warcraft\_classic_titan_\Interface\AddOns\\.opts*:
 > /XD GDKP /XD Auctionator /XD EasyFrames
 
 ## If your WOW is not in `C:\Program Files (x86)`
